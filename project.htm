@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio aloyygoks - Software Engineer yang passionate tentang AI dan pengembangan aplikasi.">
+    <meta name="keywords" content="portofolio, software engineer, AI, web development">
+    <title>aloyygoks - Portofolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; background: linear-gradient(135deg, #ffffff, #e6f7ff); color: #424242; line-height: 1.6; min-height: 100vh; }
+        .hero { background: linear-gradient(135deg, #1a237e, #4a148c); color: white; padding: 120px 0; text-align: center; position: relative; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(255, 255, 255, 0.05); z-index: 1; }
+        .hero .container { position: relative; z-index: 2; }
+        .hero img { border-radius: 50%; width: 150px; height: 150px; object-fit: cover; margin-bottom: 20px; border: 3px solid #ffd700; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: transform 0.3s ease; }
+        .hero img:hover { transform: scale(1.1); }
+        .hero h1 { font-weight: 700; letter-spacing: 1px; animation: fadeInUp 1s ease-out; }
+        .hero p { font-weight: 300; font-size: 1.2rem; animation: slideInLeft 1.5s ease-out; }
+        .section { padding: 80px 0; background-color: rgba(255, 255, 255, 0.9); border-bottom: 1px solid #e0e0e0; margin: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .card { background-color: #ffffff; border: 1px solid #e0e0e0; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: all 0.3s ease; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 8px 25px rgba(0,0,0,0.2); background-color: #f9f9f9; }
+        .card i { font-size: 2rem; color: #ffd700; margin-bottom: 10px; transition: color 0.3s ease; }
+        .card:hover i { color: #ff5722; }
+        .card h5 { color: #1a237e; font-weight: 500; animation: bounceIn 1s ease-out; }
+        .card p { animation: fadeIn 1.2s ease-out; }
+        footer { background-color: #1a237e; color: white; padding: 30px 0; text-align: center; }
+        .btn-custom { background: linear-gradient(135deg, #ffd700, #ffab00); color: #1a237e; border: none; font-weight: 500; transition: all 0.3s ease; }
+        .btn-custom:hover { transform: scale(1.05); background: linear-gradient(135deg, #ffab00, #ffd700); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        #back-to-top { position: fixed; bottom: 20px; right: 20px; display: none; z-index: 100; background: linear-gradient(135deg, #ffd700, #ffab00); color: #1a237e; border: none; border-radius: 50%; width: 50px; height: 50px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); transition: all 0.3s ease; }
+        #back-to-top:hover { transform: scale(1.1); box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        .icon-section { text-align: center; margin-bottom: 30px; }
+        .icon-section i { animation: pulse 2s infinite; }
+        h2 { color: #1a237e; font-weight: 500; letter-spacing: 0.5px; animation: fadeInDown 1s ease-out; }
+        .navbar { background-color: #1a237e; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .navbar-brand { font-weight: 700; color: #ffd700 !important; transition: color 0.3s ease; }
+        .navbar-brand:hover { color: #ffffff !important; }
+        .nav-link { color: white !important; font-weight: 400; transition: color 0.3s ease; }
+        .nav-link:hover { color: #ffd700 !important; transform: translateY(-2px); }
+        .social-links { text-align: center; margin-top: 20px; }
+        .social-links a { margin: 0 10px; color: #2d3bcf; font-size: 1.5rem; transition: all 0.3s ease; }
+        .social-links a:hover { color: #ffd700; transform: scale(1.2); }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes slideInLeft { from { opacity: 0; transform: translateX(-50px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes bounceIn { from { opacity: 0; transform: scale(0.3); } to { opacity: 1; transform: scale(1); } animation-timing-function: cubic-bezier(0.68, -0.55, 0.265, 1.55); }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" data-aos="fade-down">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">aloyygoks</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyek">Project</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Home) -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <img src="alipunk kasepna.jpeg" alt="Foto Profil Alex Johnson" data-aos="zoom-in"> <!-- Ganti dengan URL foto Anda -->
+            <h1 data-aos="fade-up" data-aos-delay="200">aloyygoks</h1>
+            <p class="lead" data-aos="fade-up" data-aos-delay="400">Software Engineer yang passionate tentang teknologi AI dan pengembangan aplikasi inovatif.</p>
+            <a href="#kontak" class="btn btn-custom btn-lg mt-3" data-aos="fade-up" data-aos-delay="600">Hubungi Saya</a>
+        </div>
+    </section>
+
+    <!-- Tentang Saya (About) -->
+    <section id="tentang" class="section" data-aos="fade-in">
+        <div class="container">
+            <div class="icon-section" data-aos="zoom-in"><i class="bi bi-person-circle"></i></div>
+            <h2 class="text-center mb-5">Tentang Saya</h2>
+            <div class="row">
+                <div class="col-md-6" data-aos="fade-right">
+                    <p>Saya berusia 28 tahun, tinggal di Jakarta, Indonesia. Latar belakang pendidikan saya adalah Sarjana Teknik Informatika dari Universitas Indonesia. Hobi saya termasuk membaca buku, bermain musik, dan hiking. Saya tertarik dengan teknologi AI, olahraga, dan fotografi.</p>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <h5>Pendidikan</h5>
+                    <ul class="list-unstyled">
+                        <li>Sarjana Teknik Informatika, Universitas Indonesia (2015-2019)</li>
+                        <li>Sertifikasi Machine Learning, Coursera (2020)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section class="section" data-aos="fade-in">
+        <div class="container">
+            <div class="icon-section" data-aos="zoom-in"><i class="bi bi-lightbulb"></i></div>
+            <h2 class="text-center mb-5">Keahlian</h2>
+            <div class="row">
+                <div class="col-md-6" data-aos="slide-right">
+                    <h5>Keterampilan Teknis</h5>
+                    <p>Sebagai pelajar, saya memiliki keahlian dalam Python, JavaScript, dan Machine Learning. Saya juga mahir dalam pengembangan web front-end dan back-end, serta analisis data menggunakan Pandas dan Scikit-learn.</p>
+                </div>
+                <div class="col-md-6" data-aos="slide-left">
+                    <h5>Keterampilan Soft Skills</h5>
+                    <p>Saya memiliki kemampuan komunikasi yang baik, kerja tim, dan problem-solving. Saya juga aktif belajar hal baru melalui proyek pribadi dan kursus online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek (Project) -->
+    <section id="proyek" class="section" data-aos="fade-in">
+        <div class="container">
+            <div class="icon-section" data-aos="zoom-in"><i class="bi bi-folder"></i></div>
+            <h2 class="text-center mb-5">Proyek</h2>
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Todolist"> <!-- Ganti dengan screenshot Todolist -->
+                        <div class="card-body">
+                            <h5 class="card-title">Todolist</h5>
+                            <p class="card-text">Aplikasi sederhana untuk mengelola daftar tugas harian, dibuat dengan HTML, CSS, dan JavaScript.</p>
+                            <a href="#" class="btn btn-custom">Lihat di GitHub</a> <!-- Ganti dengan link GitHub -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="200">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Calculator Mini"> <!-- Ganti dengan screenshot Calculator -->
+                        <div class="card-body">
+                            <h5 class="card-title">Calculator Mini</h5>
+                            <p class="card-text">Kalkulator sederhana untuk operasi matematika dasar, dibuat dengan HTML, CSS, dan JavaScript.</p>
+                            <a href="#" class="btn btn-custom">Lihat Demo</a> <!-- Ganti dengan link demo -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="300">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="My First Portfolio"> <!-- Ganti dengan screenshot Portfolio -->
+                        <div class="card-body">
+                            <h5 class="card-title">My First Portfolio</h5>
+                            <p class="card-text">Portofolio web pertama saya, menampilkan proyek dan keterampilan, dibuat dengan HTML, CSS, dan Bootstrap.</p>
+                            <a href="#" class="btn btn-custom">Lihat Detail</a> <!-- Ganti dengan link detail -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak (Contact) -->
+    <section id="kontak" class="section" data-aos="fade-in">
+        <div class="container">
+            <div class="icon-section" data-aos="zoom-in"><i class="bi bi-envelope"></i></div>
+            <h2 class="text-center mb-5">Kontak</h2>
+            <div class="row">
+                <div class="col-md-6" data-aos="fade-right">
+                    <p><strong>Email:</strong> alex.johnson@example.com</p>
+                    <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/alexjohnson">linkedin.com/in/alexjohnson</a></p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/alexjohnson">github.com/alexjohnson</a></p>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@ali.javascript" target="_blank"><i class="bi bi-tiktok"></i></a> <!-- Ganti dengan akun TikTok Anda -->
+                        <a href="https://www.instagram.com/aalliiaakbr" target="_blank"><i class="bi bi-instagram"></i></a> <!-- Ganti dengan akun Instagram Anda -->
+                        <a href="https://linkedin.com/in/alexjohnson" target="_blank"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/alipunk" target="_blank"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <form id="contact-form">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nama</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Pesan</label>
+                            <textarea class="form-control" id="message" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-custom">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer data-aos="fade-in">
+        <div class="container">
+            <p>&copy; 2023 aloyygoks. Dibuat dengan Bootstrap & HTML.</p>
+            <a href="#hero" class="text-white text-decoration-none">Kembali ke Atas</a>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn">↑</button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true }); // Animasi lebih halus dan hanya sekali
+
+                // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Back to top button
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 100) {
+                document.getElementById('back-to-top').style.display = 'block';
+            } else {
+                document.getElementById('back-to-top').style.display = 'none';
+            }
+        });
+        document.getElementById('back-to-top').addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Terima kasih! Pesan Anda telah dikirim (simulasi).');
+            this.reset();
+        });
+
+    </script>
+</body>
+</html>
